@@ -54,6 +54,7 @@ Every entry here runs fully offline on hardware you own, is open source, and was
 
 - [Jan](https://github.com/janhq/jan) - Offline desktop chat app for local models.
 - [Open WebUI](https://github.com/open-webui/open-webui) - Self-hosted web chat for Ollama and OpenAI-compatible servers.
+- [Orkas](https://github.com/Orkas-AI/Orkas) - Source-built desktop workspace for offline chat and project-based agent workflows with a local model endpoint.
 
 ## Related Lists
 
